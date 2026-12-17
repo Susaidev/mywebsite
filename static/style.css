@@ -483,6 +483,15 @@ table {
     line-height: 1.85;
 }
 
+.article-body pre {
+    max-width: 100%;
+    margin: 1.25rem 0;
+    padding: 1rem;
+    overflow-x: auto;
+    border-radius: 0.5rem;
+    line-height: 1.5;
+}
+
 .article-body h2,
 .article-body h3,
 .article-body h4 {
