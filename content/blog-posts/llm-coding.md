@@ -10,21 +10,23 @@ tags = ["LLM", "Software Development"]
 ## Intro:
 Holy moly. What a year for software developers. With LLM coding IDEs, I see why some LLM hypists say "programming is solved" after all those agents complete coding tasks with blazing speed. However, even as a college kid, I feel that LLMs are rather a double-edge sword than a pure productivity tool.
 
-During my last internship, I saw Claude Opus in Kiro followed good software design patterns that I would not have implemented on my first try. Claude also explained to me about how an application that I worked on would be deployed into a dev cluster environment. Most importantly, the steering documents and skill Markdowns controlling the agent were written by experienced software developers, including my former manager. 
+During my last internship, I saw Claude Opus in Kiro followed good software design patterns that I would not have implemented on my first try. Claude also explained to me about the deployment workflow such as how the CI/CD pipeline and Helm charts push containerized application to a docker registry and a dev k8s cluster environment. The biggest reason why the LLM agent I interacted with was so competent was probably because the steering documents and skill Markdowns were written by experienced software engineers, including my former manager. 
 
-However, LLMs could easily reveal human incompetence when used by careless people. When vibe-coders (like me in first/second year oops) use LLMs, they would not be able a secure and reliable software becuase they have little codebase understanding and debugging skills.
+However, LLMs could easily reveal human incompetence when used by careless people. When vibe-coders (like me during first/second year oops) use LLMs, they would not be able to produce a secure and reliable software within a few iterations becuase they do not 1. have solid computer science foundations that shape effectice LLM instructions and 2.understand the codebase.
 
 Even during the pre-LLM era, [Microsoft](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ownership.pdf) researchers investigated the relationship between code expertise, pre-release defects and post-release faliures. With linear regression models controlling for code attributes, the researchers found that top major contributors have a statistically significant negative relationship with defects while minor devs have a statistically significant positive one. Codebase understanding matters to avoid a debugging nightmare. Needless to say, software development is exactly the expertise that requires codebase understanding and software troubleshooting.
 
 This experience and study changed my thoughts on LLM coding. LLMs can amplify expertise and ignorance. LLM coding should absolutely be part of modern software development, but outsourcing implementation can also mean outsourcing understanding. 
 
-Now that I hope I have convinced you of the significance of both LLM-coding IDEs and software development expertise, I would like to step a bit further. Since my first year, I have been questioning the actual effect of LLM coding on technical understanding and work performance. My biggest concern is that LLMs large generation bandwidth exceeds human's comprehension bandwidth. 
+Now that I hope I have convinced you of the significance of both LLM-coding IDEs and software development expertise, I would like to step a bit further. Since my first year, I have been questioning the actual effect of LLM coding on technical understanding and work performance. My biggest concern is that LLMs large generation bandwidth exceeds human's comprehension bandwidth. I have always been thinking that the overwhelming code output produced by LLM may result in a maintainance nightmare.
 
 So I started looking into two questions:
 
-Does LLM coding hinder or enhance technical understanding?
+1. Does LLM coding hinder or enhance our technical understanding?
 
-And does LLM assistance make production code harder to maintain?
+2. Does LLM assistance make production code harder to maintain?
+
+This blog will attempt to address those questions with credible references and with my thoughts. 
 
 ## LLM coders are cheaters, or are they?
 
